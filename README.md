@@ -1,73 +1,90 @@
-# React + TypeScript + Vite
+# 🚀 DIAWW.DEV | Interface Architect Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Selamat datang di repositori resmi **DIAWW.DEV**. Ini bukan sekadar portofolio, tapi adalah sebuah "Digital Playground" yang dibangun dengan presisi, estetika **Neubrutalism**, dan sentuhan *Vintage-Modern* UI/UX.
 
-Currently, two official plugins are available:
+> "Crafting interfaces that don't just work, but also feel alive."
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🛠️ The Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Website ini dibangun menggunakan teknologi mutakhir untuk memastikan performa yang cepat dan pengalaman pengguna yang mulus:
 
-## Expanding the ESLint configuration
+* **Framework:** [React 18](https://reactjs.org/) (Vite Setup)
+* **Language:** [TypeScript](https://www.typescriptlang.org/) untuk kode yang lebih aman dan terstruktur.
+* **Styling:** [Tailwind CSS](https://tailwindcss.com/) dengan kustomisasi *Neubrutalism*.
+* **Animations:** Framer Motion & Custom CSS Keyframes (termasuk efek *Wavy Logo* 10 detikan yang ikonik itu).
+* **Icons:** Lucide React & Custom SVG.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## ✨ Key Features
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+* **Neubrutalism UI:** Desain berani dengan border tebal, warna kontras, dan shadow yang "nyata".
+* **Smart Loading System:** Sistem loading yang mendeteksi jaringan asli user dengan progres bar yang interaktif.
+* **Responsive Architecture:** Optimal di layar lebar desktop hingga genggaman smartphone.
+* **Interactive Micro-interactions:** Animasi logo yang bergelombang secara periodik untuk menarik perhatian secara halus.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🚀 Getting Started
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Ingin menjalankan project ini di lokal? Gampang banget:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+1.  **Clone Repositori**
+    ```bash
+    git clone [https://github.com/username/diaww-dev.git](https://github.com/username/diaww-dev.git)
+    ```
+
+2.  **Install Dependencies**
+    ```bash
+    npm install
+    # atau
+    yarn install
+    ```
+
+3.  **Run Development Server**
+    ```bash
+    npm run dev
+    ```
+
+4.  **Build for Production**
+    ```bash
+    npm run build
+    ```
+
+---
+
+## 📂 Project Structure
+
+```text
+src/
+├── components/     # UI Components (Navbar, Cards, Footer)
+├── assets/         # Images, Fonts, and Icons
+├── styles/         # Tailwind global configurations
+├── App.tsx         # Main entry dengan Loading System & Diaww logic
+└── main.tsx        # React DOM render
+
+🎨 Design Philosophy
+Project ini mengusung tema Interface Architect. Fokus utamanya adalah pada hirarki visual yang jelas, tipografi yang kuat, dan penggunaan ruang yang efisien namun tetap ekspresif.
+
+
+📧 Let's Connect!
+Suka dengan apa yang saya bangun? Mari berkolaborasi atau sekadar menyapa:
+
+- Website: diaww.dev
+
+- Instagram: @diaww.dev
+
+- Email: hello@diaww.dev
+
+Menjadi bagian dari perjalanan digital DIAWW. Dibuat dengan ☕ dan banyak sekali baris kode.
+---
+
+### Kenapa README ini lebih oke?
+1.  **Branding Kuat:** Langsung menyebutkan nama brand kamu dan filosofi "Interface Architect".
+2.  **Visual Hirarki:** Menggunakan tabel, bullet points, dan blok kode supaya enak dibaca (scannable).
+3.  **Instruksi Jelas:** Orang yang mampir ke GitHub kamu tahu cara instalasi dan teknologi apa yang kamu pakai.
+4.  **Kepribadian:** Ada kutipan di awal yang bikin portofolio kamu terasa lebih punya "nyawa".
+
+Apakah ada bagian spesifik (misal link media sosial) yang mau saya ganti atau tambahkan?
