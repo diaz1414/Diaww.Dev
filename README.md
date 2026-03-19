@@ -90,7 +90,7 @@ Project ini dibangun di atas fondasi **Digital Craftsmanship**, di mana estetika
 
 Suka dengan apa yang saya bangun? Mari berkolaborasi atau sekadar menyapa melalui jalur resmi di bawah ini:
 
-* 🌐 **Website:** [diaww.dev.codai.site](https://diaww.dev.codai.site)
+* 🌐 **Website:** [diaww.dev.codai.site](https://diawwdev.codai.site)
 * 📸 **Instagram:** [@_ferdiazrip](https://instagram.com/_ferdiazrip)
 * 📩 **Email:** [ferdiazprasida@gmail.com](mailto:ferdiazprasida@gmail.com)
 
@@ -116,7 +116,7 @@ Jika kamu merasa terbantu atau sekadar ingin mengapresiasi karya saya, kamu bisa
 
 ---
 
-**Built with ☕, 💻, and a lot of Precision.** Copyright © 2026 **[DIAWW.DEV](https://diaww.dev.codai.site)**
+**Built with ☕, 💻, and a lot of Precision.** Copyright © 2026 **[DIAWW.DEV](https://diawwdev.codai.site)**
 
 </div>
 
