@@ -358,17 +358,17 @@ useEffect(() => {
               {
                 title: "Website UMKM & Bisnis",
                 desc: "Website profesional untuk UMKM, toko, cafe, jasa agar terlihat terpercaya dan mudah ditemukan.",
-                img: "https://www.oso-web.com/wp-content/uploads/2018/04/Image_1-4.jpeg",
+                img: "/layanan/umkm.png",
               },
               {
                 title: "Website Custom Sesuai Kebutuhan",
                 desc: "Dari landing page sederhana hingga sistem custom dengan fitur khusus.",
-                img: "https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=900&q=80",
+                img: "/layanan/custom.png",
               },
               {
                 title: "Website Personal & Brand",
                 desc: "Website personal branding, freelancer, atau profesional yang ingin tampil kredibel.",
-                img: "https://designwebkit.com/wp-content/uploads/2022/12/custom-website-design-that-converts.jpg",
+                img: "/layanan/design.png",
               },
             ].map((item, i) => (
               <div key={i} className={`reveal ${ovalCard}`}>
