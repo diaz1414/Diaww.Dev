@@ -630,7 +630,7 @@ useEffect(() => {
   
   {/* Option 1: Open Mail Client */}
   <a 
-    href="mailto:ferdiazprasida@gmail.com" 
+   href="mailto:ferdiazprasida@gmail.com?subject=Konsultasi%20Website%20-%20DIAWW.DEV&body=Halo%20DIAWW.DEV%2C%0A%0ASaya%20ingin%20tanya%20jasa%20pembuatan%20web..."
     onClick={playClick} 
     className="w-full flex items-center justify-center gap-4 p-5 bg-blue-600 text-white border-4 border-slate-950 rounded-[30px] font-black uppercase tracking-tight shadow-[5px_5px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-1 hover:translate-y-1 transition-all group"
   >
